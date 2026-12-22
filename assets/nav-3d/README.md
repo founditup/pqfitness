@@ -1,0 +1,3 @@
+# PQ FIT 3D navigation artwork
+
+Generated with the built-in ChatGPT image-generation tool on 26 November 2026. Five transparent PNGs are bundled locally for Today, Train, Book, Fuel and Progress. They share glossy ivory ceramic, electric violet and brushed gold materials, centered square composition and a crisp shape for small mobile tabs. The prompts specified no text, letters, frame, floor or background. Today is a home with an exercise pulse; Train uses dumbbells; Book uses a checked calendar; Fuel uses a meal bowl; Progress uses a three-step podium with a star. The same Train and Book art appears in the member home shortcuts. Native accessible tab labels remain text.

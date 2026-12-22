@@ -1,0 +1,11 @@
+const crypto = require('node:crypto');
+const {createClient} = require('@supabase/supabase-js');
+const required = (key) => { const value=process.env[key]; if(!value) throw new Error('Payment gateway is not configured'); return value; };
+const serverKey = () => process.env.SUPABASE_SECRET_KEY || required('SUPABASE_SERVICE_ROLE_KEY');
+const db = () => createClient(required('EXPO_PUBLIC_SUPABASE_URL'),serverKey(),{auth:{persistSession:false,autoRefreshToken:false}});
+const equal = (a,b) => { if(!a||!b||a.length!==b.length)return false;return crypto.timingSafeEqual(Buffer.from(a),Buffer.from(b)); };
+const razorpayRequest=async(version,path,options={})=>{const auth=Buffer.from(`${required('RAZORPAY_KEY_ID')}:${required('RAZORPAY_KEY_SECRET')}`).toString('base64');const response=await fetch(`https://api.razorpay.com/${version}${path}`,{...options,headers:{Authorization:`Basic ${auth}`,'Content-Type':'application/json',...(options.headers||{})}});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(`Razorpay request failed (${response.status})`);return data;};
+const merchantRequest=(path,options={})=>razorpayRequest('v1',path,options);
+const verifiedPaidLink=(provider,intent)=>{const amount=Number(intent.amount_minor);return Number.isSafeInteger(amount)&&provider.status==='paid'&&provider.amount_paid===amount&&provider.currency===intent.currency&&provider.reference_id===intent.reference_id&&Array.isArray(provider.payments)&&provider.payments.some(payment=>payment.status==='captured'&&payment.amount===amount);};
+const json=(res,status,value)=>res.status(status).json(value);
+module.exports={db,equal,merchantRequest,razorpayRequest,verifiedPaidLink,required,serverKey,json,crypto};

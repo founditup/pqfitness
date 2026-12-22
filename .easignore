@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.vercel/
+dist*/
+reports/
+docs/
+.env*
+*.log
+*.apk
+*.aab
+credentials.json
+*.keystore

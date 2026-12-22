@@ -1,0 +1,203 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=19mm,headheight=13pt,footskip=13mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{caption}
+
+\definecolor{ink}{HTML}{182225}
+\definecolor{muted}{HTML}{526064}
+\definecolor{rulecolor}{HTML}{D7E0DF}
+\definecolor{teal}{HTML}{087F78}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={PQ FIT - Implementation verification},pdfauthor={PQ FIT project team}}
+\captionsetup{font=small,labelfont=bf,textfont=it,justification=raggedright,singlelinecheck=false}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[itemize]{leftmargin=*,topsep=3pt,itemsep=3pt,parsep=0pt}
+\renewcommand{\arraystretch}{1.22}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}PQ FIT / IMPLEMENTATION VERIFICATION}
+\fancyhead[R]{\small\sffamily\color{muted}16 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{muted}Internal review copy}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\sectiontitle}[2]{%
+  {\small\sffamily\bfseries\color{teal}#1}\par\vspace{3pt}
+  {\LARGE\sffamily\bfseries\color{ink}#2}\par\vspace{5pt}
+  {\color{rulecolor}\rule{\linewidth}{0.5pt}}\vspace{8pt}
+}
+\newcommand{\fact}[2]{\textbf{#1}\quad #2\par}
+\newcommand{\status}[1]{{\sffamily\bfseries\color{teal}#1}}
+
+\begin{document}
+\thispagestyle{empty}
+\vspace*{13mm}
+{\large\sffamily\bfseries\color{teal}PQ FIT}\par
+\vspace{21mm}
+{\Huge\sffamily\bfseries\color{ink}Implementation\par verification}\par
+\vspace{7mm}
+{\large\color{muted}Automatic steps, shared community, and trainer availability}\par
+\vspace{20mm}
+{\color{rulecolor}\rule{\linewidth}{0.7pt}}\par
+\begin{tabularx}{\linewidth}{@{}p{33mm}X@{}}
+\textbf{Prepared} & 16 December 2026 \tabularnewline
+\textbf{Client notes} & 15 December 2026, 10:14--10:18 pm IST \tabularnewline
+\textbf{Application} & React Native / Expo; production web at \href{https://www.pqfit.club/}{www.pqfit.club} \tabularnewline
+\textbf{Evidence} & Signed-in application captures, source review, TypeScript and bundle checks, and isolated Supabase QA transactions \tabularnewline
+\end{tabularx}
+\vspace{15mm}
+\textbf{Scope.} This record addresses three requested changes. It records what the application currently displays, how data access is enforced, and which device checks remain open. Screenshots show restricted QA accounts; they are not visual mockups.
+
+\vfill
+\begin{tabularx}{\linewidth}{@{}p{38mm}X@{}}
+\toprule
+Area & Status at review \\
+\midrule
+Member steps & Manual entry removed; automatic mobile sync implemented. Physical-device reading remains to be verified. \\
+Community & Cross-gym feed, reactions, comments, and public profiles verified with live QA data. \\
+Trainer availability & First-sign-in setup and booking enforcement verified. \\
+Android package & Updated APK not built: signed-in EAS account lacks project access. \\
+\bottomrule
+\end{tabularx}
+\clearpage
+
+\sectiontitle{01 / MEMBER TODAY}{Automatic step count}
+\textbf{Client requirement.} Count steps from the phone automatically instead of asking members to type a number.
+
+\begin{minipage}[t]{0.46\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{screenshots/member-steps.jpg}
+\captionof{figure}{Signed-in QA member on web. The Today card shows the step meter and a mobile-app availability message; there is no manual input or Save control.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\vspace{0pt}
+\raggedright
+\fact{Application}{The Today card reads the synced daily total and shows permission, sync, or error status.}
+\fact{iOS}{Core Motion supplies steps from the start of the gym's local day.}
+\fact{Android}{Health Connect supplies the daily aggregate in a custom native build.}
+\fact{Sync timing}{On screen load, app resume, and once per minute while the app is active.}
+\vspace{3mm}
+\textbf{Data rule}\par
+\small The \texttt{record\_device\_steps} function checks authenticated membership, gym, current gym-local date, source, and range. It retains the higher daily total on repeat sync. Direct member insert and update privileges are revoked.\normalsize
+\vspace{5mm}
+{\color{rulecolor}\rule{\linewidth}{0.5pt}}\par
+\textbf{Verification}\par
+\begin{itemize}
+\item Manual entry is absent in the signed-in web capture.
+\item TypeScript and Android JavaScript export passed.
+\item Supabase privileges were inspected: authenticated users can call the scoped function but cannot write step rows directly.
+\end{itemize}
+\textbf{Open check.} A real iPhone and Android device reading has not been verified. The web screenshot correctly shows no native sensor access. The Android APK must be rebuilt before Health Connect can run.
+\end{minipage}
+\clearpage
+
+\sectiontitle{02 / COMMUNITY}{A shared feed across gyms}
+\textbf{Client requirement.} Members, trainers, and owners should see posts from other users, react, comment, and view member profiles.
+
+\begin{minipage}[t]{0.44\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{screenshots/community-feed.jpg}
+\captionof{figure}{Signed-in QA member viewing the shared community feed.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.52\linewidth}
+\vspace{0pt}
+\raggedright
+\textbf{Access model}\par
+\begin{itemize}
+\item An active member, trainer, or owner can read community posts across gyms.
+\item Publishing requires an active membership at the author's own gym.
+\item Reactions are limited to one current reaction per user and post. Comments are associated with their author.
+\item Public identity cards contain name and avatar only; private account data stays outside the community query.
+\end{itemize}
+\textbf{Live QA result}\par
+\small A member in gym A read two posts from gym B and opened the author's public card. Reaction and comment operations, including reaction updates, were checked in rolled-back transactions. A suspended membership read no feed or identity cards.\normalsize
+\vspace{5mm}
+{\color{rulecolor}\rule{\linewidth}{0.5pt}}\par
+\textbf{Open check.} A physical-device photo or video upload and playback test is still required. The feed and access rules were verified without changing production posts.
+\end{minipage}
+\clearpage
+
+\sectiontitle{02 / COMMUNITY}{Interaction and profile views}
+The following captures show the controls and public profile reached from a post. They are from the signed-in QA member session.\par
+\vspace{5mm}
+\begin{minipage}[t]{0.47\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{screenshots/community-comments.jpg}
+\captionof{figure}{Reaction choices and comment composer on a post.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{screenshots/community-profile.jpg}
+\captionof{figure}{Public member card with the author's recent posts.}
+\end{minipage}\par
+\vfill
+\textbf{Database checks.} Row-level security and storage policies were applied through the Supabase connection. The public identity table is intentionally limited to display name and avatar URL. Reactions and comments were exercised in transactions that were rolled back afterward.
+\clearpage
+
+\sectiontitle{03 / TRAINER}{Availability at first sign-in}
+\textbf{Client requirement.} Ask trainers for weekly coaching times, whether they are active today, and how many members they can monitor per session.
+
+\begin{minipage}[t]{0.46\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{screenshots/trainer-setup.jpg}
+\captionof{figure}{Restricted QA trainer on first sign-in. No QA schedule was saved for this capture.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\vspace{0pt}
+\raggedright
+\textbf{Setup flow}\par
+\begin{itemize}
+\item Add weekly sessions by weekday, start time, end time, and member capacity (1--25).
+\item Set today's active state during setup; change it later in Slots.
+\item Save a complete schedule before entering the live trainer workspace.
+\end{itemize}
+\textbf{Booking rule}\par
+\small A day-off setting makes trainer sessions unavailable for new reservations. The database guard covers inserts and updates; a cancelled booking cannot be reactivated while the trainer is inactive.\normalsize
+\vspace{5mm}
+{\color{rulecolor}\rule{\linewidth}{0.5pt}}\par
+\textbf{Live QA result}\par
+\small In an isolated rolled-back test, a trainer schedule was created and then marked inactive. Availability became zero and a new member booking was rejected. A cancelled booking reactivation was also rejected. The QA setup and slot records were removed by rollback.\normalsize
+\end{minipage}
+\clearpage
+
+\sectiontitle{RELEASE RECORD}{Checks and outstanding work}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{57mm}X@{}}
+\toprule
+Check and result & Evidence \\
+\midrule
+\status{PASS} \quad TypeScript & \texttt{npx tsc --noEmit} \\
+\status{PASS} \quad Demo regression & \texttt{npm run test:demo} \\
+\status{PASS} \quad Android JS export & \texttt{npx expo export --platform android} \\
+\status{PASS} \quad Community permissions & Cross-gym read and no-membership denial checked with live Supabase QA identities. \\
+\status{PASS} \quad Community interactions & Reaction and comment operations in rolled-back QA transactions. \\
+\status{PASS} \quad Trainer booking guard & Inactive day blocked new booking and cancelled-booking reactivation. \\
+\status{LIVE} \quad Production web & \href{https://www.pqfit.club/}{www.pqfit.club} returned the deployed application. \\
+\textbf{BLOCKED} \quad Android build & Current EAS account lacks project build access; no fresh native package was issued. \\
+\bottomrule
+\end{tabularx}
+
+\vspace{9mm}
+\textbf{Device checks before mobile release}\par
+\begin{enumerate}[leftmargin=*,itemsep=4pt]
+\item Grant the signed-in EAS account access to the PQ FIT project and build a new Android APK with Health Connect.
+\item On iOS and Android, grant step permission and compare a real day total with the Supabase record and displayed PQ score.
+\item Upload a community photo and video from an authenticated device and verify playback from another account.
+\end{enumerate}
+\vspace{3mm}
+\textbf{Interpretation.} Device step totals are reported by the client. The server validates access and plausible daily input, but it cannot cryptographically attest a sensor reading.
+
+\vfill
+{\color{rulecolor}\rule{\linewidth}{0.5pt}}\par
+{\small\color{muted}\textbf{Source index.} Automatic step hook; member workspace; community screen; trainer setup and entry gate; Supabase migrations dated 16 December 2026.}
+\end{document}

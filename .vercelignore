@@ -1,0 +1,6 @@
+releases/
+reports/
+dist-*/
+*.apk
+*.aab
+.env*

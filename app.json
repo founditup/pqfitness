@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "PQ FIT",
+    "slug": "pqfit",
+    "scheme": "pqfit",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "PQ FIT uses your location to verify gym check-in within 50 meters.",
+          "locationAlwaysAndWhenInUsePermission": "PQ FIT uses location during an active gym visit to check you out when you leave.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "PQ FIT uses your camera to capture meal evidence.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-video",
+      ["expo-sensors", { "motionPermission": "PQ FIT reads your phone's step count to update your daily activity and PQ score." }],
+      "react-native-health-connect",
+      ["expo-build-properties", { "android": { "minSdkVersion": 26 } }]
+    ],
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "package": "com.pqfit.app",
+      "versionCode": 1,
+      "permissions": ["android.permission.health.READ_STEPS"]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "owner": "pqfits-team",
+    "extra": {
+      "eas": {
+        "projectId": "4d212eb7-5ee2-4625-aab6-b389806538f7"
+      }
+    }
+  }
+}

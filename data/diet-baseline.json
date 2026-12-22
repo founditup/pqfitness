@@ -1,0 +1,1157 @@
+[
+  {
+    "goal": "muscle_gain",
+    "weekday": 1,
+    "title": "CLASSIC NORTH INDIAN HYPERTROPHY",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "1 glass lukewarm water + 5 soaked almonds, 2 walnuts + 1 banana",
+        "non_vegetarian": "1 glass lukewarm water + 5 soaked almonds, 2 walnuts + 1 banana"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "150g low-fat Paneer bhurji + 2 multigrain rotis + 1 bowl curd (150g)",
+        "non_vegetarian": "4 whole eggs + 2 egg whites bhurji + 2 multigrain rotis + 1 cup green tea"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "1 scoop Whey protein in 250ml water/milk + 1 apple",
+        "non_vegetarian": "1 scoop Whey protein in 250ml water + 1 apple"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "1.5 bowls cooked brown/white rice + 1.5 bowls Rajma curry + 100g grilled tofu/paneer + green salad",
+        "non_vegetarian": "1.5 bowls cooked rice + 180g chicken breast curry + 1 bowl dal + green salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "2 brown bread slices with 0.5 tbsp peanut butter + 1 black coffee",
+        "non_vegetarian": "2 brown bread slices with 0.5 tbsp peanut butter + 1 black coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein in water + 50g boiled sweet potato (shakarkandi)",
+        "non_vegetarian": "1 scoop Whey protein in water + 50g boiled sweet potato (shakarkandi)"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "60g Soya chunks masala + 2 jowar/wheat rotis + sautéed veggies",
+        "non_vegetarian": "180g grilled tandoori chicken + 2 rotis + sautéed broccoli/beans"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm low-fat milk + pinch of turmeric & cinnamon",
+        "non_vegetarian": "250ml warm low-fat milk + pinch of turmeric"
+      }
+    ]
+  },
+  {
+    "goal": "muscle_gain",
+    "weekday": 2,
+    "title": "HIGH-PROTEIN DESI POWER PLAN",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Jeera water + 10g soaked raisins + 4 soaked almonds",
+        "non_vegetarian": "Jeera water + 10g soaked raisins + 4 soaked almonds"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 Moong dal chillas stuffed with 100g grated paneer + mint chutney",
+        "non_vegetarian": "3 egg omelette with veggies + 1 stuffed paneer/aloo paratha (less ghee)"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "1 glass Sattu drink (40g chana sattu + lemon + roasted jeera)",
+        "non_vegetarian": "3 boiled egg whites + 1 whole egg + 1 orange/guava"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 rotis + 1.5 bowls Chole (chickpeas) + 1 bowl boondi raita + cucumber salad",
+        "non_vegetarian": "1.5 bowls jeera rice + 180g chicken keema/curry + 1 bowl curd + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "1 bowl masala oats (50g) + 1 banana",
+        "non_vegetarian": "1 bowl masala oats (50g) + 1 banana"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein + 4–5 dates (khajoor)",
+        "non_vegetarian": "1 scoop Whey protein + 4–5 dates (khajoor)"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "150g Kadhai paneer (low oil) + 1.5 bowls steamed rice + mix veg",
+        "non_vegetarian": "180g baked/pan-seared fish (rohu/surmai/tilapia) + 1.5 bowls rice + stir-fry veggies"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "200ml warm milk + 1 tsp ashwagandha/cardamom",
+        "non_vegetarian": "150ml warm milk + pinch of nutmeg"
+      }
+    ]
+  },
+  {
+    "goal": "muscle_gain",
+    "weekday": 3,
+    "title": "SOUTH INDIAN LEAN BULK",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Warm lemon water + 6 soaked almonds + 1 banana",
+        "non_vegetarian": "Warm lemon water + 6 soaked almonds + 1 banana"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "3 idlis + 1.5 bowls sambar + coconut chutney + 120g grilled paneer",
+        "non_vegetarian": "3 idlis + 1 bowl sambar + 4 boiled eggs (3 whites, 1 whole)"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "1 glass buttermilk (chaas) + 1 bowl sprouted moong & chana chaat",
+        "non_vegetarian": "1 scoop Whey protein in water + 1 bowl papaya/watermelon"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "1.5 bowls steamed rice + 1.5 bowls dal tadka + 60g soya bhurji + curd",
+        "non_vegetarian": "1.5 bowls steamed rice + 180g Chettinad/pepper chicken + rasam + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "2 rice cakes / 2 idlis + 1 tbsp peanut butter + black coffee",
+        "non_vegetarian": "2 rice cakes / 2 idlis + 1 tbsp peanut butter + black coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein in 250ml milk/water + 1 banana",
+        "non_vegetarian": "1 scoop Whey protein in 250ml water + 1 banana"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "2 Ragi/jowar dosas + 150g paneer/tofu curry + sautéed beans",
+        "non_vegetarian": "2 Ragi/wheat dosas + 180g egg/chicken curry + sautéed veggies"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm milk + 5 crushed almonds",
+        "non_vegetarian": "150ml warm milk"
+      }
+    ]
+  },
+  {
+    "goal": "muscle_gain",
+    "weekday": 4,
+    "title": "OATS, SPROUTS & CLEAN PROTEIN",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "1 glass warm water + 2 soaked figs (anjeer) + 4 walnuts",
+        "non_vegetarian": "1 glass warm water + 2 soaked figs (anjeer) + 4 walnuts"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "45g rolled oats cooked in 200ml milk + 1 scoop whey + 1 tbsp chia seeds + banana",
+        "non_vegetarian": "45g rolled oats in 200ml milk + 4 egg whites & 2 whole eggs + 1 apple"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "150g roasted paneer tikka cubes + mint chutney",
+        "non_vegetarian": "150g grilled chicken tikka pieces + mint chutney"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 multigrain rotis + 1.5 bowls black chana curry + 1 bowl curd + salad",
+        "non_vegetarian": "2 multigrain rotis + 180g homestyle chicken curry + 1 bowl dal + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "100g boiled sweet potato chaat + lemon + black coffee",
+        "non_vegetarian": "100g boiled sweet potato chaat + lemon + black coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein + 1 bowl white rice / poha",
+        "non_vegetarian": "1 scoop Whey protein + 1 bowl white rice / poha"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "1.5 bowls khichdi (moong dal + rice) with 1 tsp ghee + 120g grilled tofu/paneer",
+        "non_vegetarian": "1.5 bowls khichdi + 180g grilled fish/chicken breast + green salad"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "200ml warm low-fat milk",
+        "non_vegetarian": "200ml warm low-fat milk"
+      }
+    ]
+  },
+  {
+    "goal": "muscle_gain",
+    "weekday": 5,
+    "title": "METABOLIC BOOST & HIGH VOLUME",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Cinnamon water + 5 soaked almonds + 1 banana",
+        "non_vegetarian": "Cinnamon water + 5 soaked almonds + 1 banana"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 Besan chillas + 150g paneer stuffing + 1 glass toned milk",
+        "non_vegetarian": "4-egg masala omelette + 3 slices whole-wheat toast + 1 glass milk"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "1 bowl Greek yogurt / hung curd (150g) + mixed berries/pomegranate",
+        "non_vegetarian": "1 scoop Whey protein + 1 handful roasted makhana (30g)"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "1.5 bowls rice + 1.5 bowls Dal Makhani (home-cooked, low butter) + 60g soya chunks + salad",
+        "non_vegetarian": "1.5 bowls rice + 200g tandoori/grilled chicken + 1 bowl dal + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "1 bowl thick poha with peanuts & peas + 1 espresso/black coffee",
+        "non_vegetarian": "1 bowl thick poha with peanuts & peas + 1 espresso/black coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein in water + 1 banana",
+        "non_vegetarian": "1 scoop Whey protein in water + 1 banana"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "150g Palak Paneer + 2 whole-wheat rotis + cucumber raita",
+        "non_vegetarian": "180g Palak Chicken + 2 whole-wheat rotis + green salad"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm turmeric milk",
+        "non_vegetarian": "250ml warm turmeric milk"
+      }
+    ]
+  },
+  {
+    "goal": "muscle_gain",
+    "weekday": 6,
+    "title": "WEEKEND STRENGTH & RECOVERY",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "1 glass warm water + 5 soaked almonds + 2 walnuts",
+        "non_vegetarian": "1 glass warm water + 5 soaked almonds + 2 walnuts"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 Stuffed Paneer Parathas (150g paneer) + 1 bowl curd + skip white butter/ghee",
+        "non_vegetarian": "2 Egg-stuffed/keema parathas + 1 bowl curd + 2 boiled egg whites"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "1 scoop Whey protein smoothie (water + banana + 0.5 tbsp peanut butter)",
+        "non_vegetarian": "1 scoop Whey protein smoothie (water + banana + 0.5 tbsp peanut butter)"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 bowls Veg/Soya Pulao (60g soya) + 1 bowl kadhi/dal + 100g paneer salad",
+        "non_vegetarian": "1.5 bowls Chicken Biryani/Pulao (200g chicken) + 1 bowl raita + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "2 multigrain toasts + 1 tbsp honey + black coffee",
+        "non_vegetarian": "2 multigrain toasts + 1 tbsp honey + black coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein + 1 bowl boiled white chana chaat",
+        "non_vegetarian": "1 scoop Whey protein + 4 boiled egg whites + 1 apple"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "150g Matar Paneer + 2 rotis + 1 bowl green moong dal",
+        "non_vegetarian": "200g Grilled Fish/Chicken Tikka + 2 rotis + sautéed vegetables"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm milk",
+        "non_vegetarian": "250ml warm milk"
+      }
+    ]
+  },
+  {
+    "goal": "muscle_gain",
+    "weekday": 7,
+    "title": "DIGESTIVE RESET & CLEAN REFEED",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Jeera-ajwain water + 6 soaked almonds + 1 seasonal fruit",
+        "non_vegetarian": "Jeera-ajwain water + 6 soaked almonds + 1 seasonal fruit"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "1 bowl Vegetable Dalia (broken wheat) + 150g paneer bhurji",
+        "non_vegetarian": "1 bowl Vegetable Dalia + 4 whole eggs scrambled"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "1 glass coconut water + 1 bowl mixed sprouts (moong, moth, chana)",
+        "non_vegetarian": "1 glass coconut water + 150g grilled chicken/egg salad"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 rotis + 1.5 bowls Lobia (black-eyed peas) curry + 1 bowl curd + salad",
+        "non_vegetarian": "1 bowl rice + 180g homestyle fish/chicken curry + 1 bowl dal + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "1 banana + 5g roasted peanuts/almonds (4–5 pcs) + green tea/coffee",
+        "non_vegetarian": "1 banana + 5g roasted peanuts/almonds (4–5 pcs) + green tea/coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "1 scoop Whey protein in water + 50g puffed rice (murmura) / sweet potato",
+        "non_vegetarian": "1 scoop Whey protein in water + 50g sweet potato"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "150g Tawa Paneer + 2 rotis + 1 bowl clear vegetable soup",
+        "non_vegetarian": "180g Lemon Herb Chicken + 2 rotis + 1 bowl clear chicken/veg soup"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm milk + pinch of turmeric",
+        "non_vegetarian": "150ml warm milk + pinch of turmeric"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 1,
+    "title": "CLASSIC NORTH INDIAN HYPERTROPHY",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "5 almonds + 2 walnut halves",
+        "non_vegetarian": "1 boiled egg + Almonds"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 idlis + sambar 150ml",
+        "non_vegetarian": "1 egg dosa + sambar 150ml"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Sprouts salad 100g + buttermilk 200ml",
+        "non_vegetarian": "Boiled eggs 2 + Cucumber 100g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Rice 100g + dal 150g + any vegetable curry 150g",
+        "non_vegetarian": "Rice 100g + Chicken 120g + any vegetable curry 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana(100g)",
+        "non_vegetarian": "Banana(100g)"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Low fat paneer 100g + roasted chana",
+        "non_vegetarian": "2 boiled eggs + roasted chana"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "2 chapatis (60g) + paneer curry(100g) + salad (150g)",
+        "non_vegetarian": "2 chapatis + fish (120g) + salad"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm low-fat milk + pinch of turmeric & cinnamon",
+        "non_vegetarian": "150ml warm low-fat milk + pinch of turmeric"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 2,
+    "title": "HIGH-PROTEIN DESI POWER PLAN",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Warm milk",
+        "non_vegetarian": "Egg whites + banana"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 moong dal chillas + curd 100g",
+        "non_vegetarian": "2 boiled eggs + 2 whole wheat bread slices"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Roasted chana 30g + guava",
+        "non_vegetarian": "Egg whites + apple"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 rotis + low fat paneer 150g + vegetable curry 150g",
+        "non_vegetarian": "Chicken breast (150 g) + rice (100 g) + vegetables (100 g)"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana 100g",
+        "non_vegetarian": "1 banana"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Whey protein 30g in water + banana oats smoothie",
+        "non_vegetarian": "Whey protein 30g in water + banana oats smoothie"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Soya chunks 40g dry + rice 100g + any vegetable curry",
+        "non_vegetarian": "Fish 150g + 2 chapatis + salad100g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "200ml warm milk + 1 tsp ashwagandha/cardamom",
+        "non_vegetarian": "150ml warm milk + pinch of nutmeg"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 3,
+    "title": "SOUTH INDIAN LEAN BULK",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Amla juice 20ml + 5 soaked almonds",
+        "non_vegetarian": "2 boiled eggs + warm water"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Oats 40g dry + milk 200ml",
+        "non_vegetarian": "Oats 40g dry + 2 egg whites"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Low fat paneer 50g + cucumber 100g",
+        "non_vegetarian": "Grilled chicken 75g + cucumber 100g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Brown rice 100g + Rajma 150g + salad",
+        "non_vegetarian": "Brown rice 100g + Chicken 120g + salad"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana 100g",
+        "non_vegetarian": "Banana 100g"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Milk 200ml + roasted chana 30g + sprouts chaat 100g",
+        "non_vegetarian": "2 boiled egg whites + sprouts chaat 100g"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Dal 150g + 2 chapatis + vegetables 120g",
+        "non_vegetarian": "Fish 150g + 2 chapatis + vegetables 120g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm milk + 5 crushed almonds",
+        "non_vegetarian": "150ml warm milk"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 4,
+    "title": "OATS, SPROUTS & CLEAN PROTEIN",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Half Banana + 10g pumpkin seeds",
+        "non_vegetarian": "3 egg whites"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Vegetable poha 150g + curd 100g",
+        "non_vegetarian": "2 egg vegetable omelette"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Greek yogurt 100g + apple",
+        "non_vegetarian": "Chicken clear soup + papaya"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 chapatis + dal 150g + any vegetable curry 100g",
+        "non_vegetarian": "2 chapatis + Chicken 150g + any vegetable curry 100g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana + black coffee 150ml",
+        "non_vegetarian": "Banana + boiled egg"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Greek yogurt 200g + oats 20g",
+        "non_vegetarian": "Chicken breast + sweet potato"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Vegetable kichidi 200g + paneer 100g",
+        "non_vegetarian": "Rice 100g + fish 120g + salad"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "200ml warm low-fat milk",
+        "non_vegetarian": "200ml warm low-fat milk"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 5,
+    "title": "METABOLIC BOOST & HIGH VOLUME",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Soaked chia seeds 10g + lemon water 250ml",
+        "non_vegetarian": "Low fat milk + boiled egg"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 pesarattu + tomato/allam chutney 20g",
+        "non_vegetarian": "2 egg dosas + sambar 100ml"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Boiled green gram 100g",
+        "non_vegetarian": "Egg omelette"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Rice 100g + dal 180g + any vegetable curry 150g",
+        "non_vegetarian": "Chicken 120g fish + rice 100g + any vegetable curry 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Boiled sweet potato",
+        "non_vegetarian": "Apple + boiled egg"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Milk 250ml + roasted chana 30g",
+        "non_vegetarian": "Boiled eggs + whole wheat bread"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Soya chunks 40g dry + 2 chapatis",
+        "non_vegetarian": "Fish 120g + 2 chapatis + salad"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm turmeric milk",
+        "non_vegetarian": "250ml warm turmeric milk"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 6,
+    "title": "WEEKEND STRENGTH & RECOVERY",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Papaya 100g + 5 soaked almonds",
+        "non_vegetarian": "Grilled chicken breast"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Vegetable upma 150g + curd 100g",
+        "non_vegetarian": "2 eggs + 2 whole wheat bread slices"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Boiled chickpeas 75g + cucumber 100g",
+        "non_vegetarian": "Grilled fish 75g + cucumber 100g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Rice 100g + rajma 150g + vegetable curry 150g",
+        "non_vegetarian": "Rice 100g + egg curry 2 eggs + vegetable curry"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana + low fat curd 100g",
+        "non_vegetarian": "Banana + 2 egg whites"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Moong dal chilla 2 + curd 100g",
+        "non_vegetarian": "Chicken sandwich 75g of chicken & 2 bread slices"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Soya chunks 40g dry + 2 chapatis",
+        "non_vegetarian": "Chicken 120g + 2 chapatis"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm milk",
+        "non_vegetarian": "250ml warm milk"
+      }
+    ]
+  },
+  {
+    "goal": "fat_loss",
+    "weekday": 7,
+    "title": "DIGESTIVE RESET & CLEAN REFEED",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Buttermilk 200ml + roasted chana 15g",
+        "non_vegetarian": "Boiled egg 1 + apple"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 moong dal chillas + curd 100g",
+        "non_vegetarian": "2 eggs + 2 whole wheat bread slices"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Almonds 15g + papaya 150g",
+        "non_vegetarian": "Boiled egg 1 + Greek yogurt 100g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 chapatis + paneer 120g + any vegetable curry 100g",
+        "non_vegetarian": "2 chapatis + chicken keema 120g + vegetable"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Poha 100g prepared",
+        "non_vegetarian": "Whole wheat toast 1 slice + egg omelette"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Tofu 100g + whole wheat bread 2 slices",
+        "non_vegetarian": "Tuna 100g + whole wheat bread 2 slices"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Chole 150g + 2 chapatis + salad",
+        "non_vegetarian": "Chicken curry 120g chicken + 2 chapatis + salad"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm milk + pinch of turmeric",
+        "non_vegetarian": "150ml warm milk + pinch of turmeric"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 1,
+    "title": "CLASSIC NORTH INDIAN HYPERTROPHY",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "5(10g) soaked almonds + water",
+        "non_vegetarian": "5 (10g)soaked almonds + water"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 moong dal chillas + curd(100g)",
+        "non_vegetarian": "2 whole eggs + whole-wheat bread 2 slices (60g)"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Apple + buttermilk / Guava + plain curd/ Papaya + roasted chana",
+        "non_vegetarian": "Apple + buttermilk / Guava + plain curd/ Papaya + roasted chana"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 chapatis + cooked dal (150g) + paneer(75g) + vegetable curry (150g)",
+        "non_vegetarian": "2 chapatis + Cooked chicken (120g) + vegetable curry (200g) +curd (100g)"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana(100g) + dates (15g)",
+        "non_vegetarian": "Banana(100g) + dates (15g)"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Milk(250ml) + roasted chana (25g)",
+        "non_vegetarian": "2 boiled eggs (100g) + milk (200ml)"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "2 chapatis (60g) + dal (150g) + salad (150g)",
+        "non_vegetarian": "2 chapatis + fish (120g) + vegetable curry (150g)"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm low-fat milk + pinch of turmeric & cinnamon",
+        "non_vegetarian": "150ml warm low-fat milk + pinch of turmeric"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 2,
+    "title": "HIGH-PROTEIN DESI POWER PLAN",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Warm water + soaked almonds 6g",
+        "non_vegetarian": "Warm water + 1 boiled egg"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Besan chilla 60g + Paneer 75g",
+        "non_vegetarian": "2 egg dosas + sambar 150ml"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Fruit + curd 150g",
+        "non_vegetarian": "Fruit + curd 150g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 rotis + dal 180g + vegetable curry 150g + curd 100g",
+        "non_vegetarian": "Chicken breast (150 g) + rice (150 g) + vegetables (150 g)"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana 100g",
+        "non_vegetarian": "1 banana"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Milk + Roasted chana 30g",
+        "non_vegetarian": "2 boiled eggs + Milk 200ml"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Low fat paneer 150g + 2 chapatis +vegetable curry 150g",
+        "non_vegetarian": "Grilled fish 150g + 2 chapatis + vegetables 150g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "200ml warm milk + 1 tsp ashwagandha/cardamom",
+        "non_vegetarian": "150ml warm milk + pinch of nutmeg"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 3,
+    "title": "SOUTH INDIAN LEAN BULK",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Toned milk 200ml",
+        "non_vegetarian": "2 boiled eggs 66g"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 besan chillas + low fat paneer 75g",
+        "non_vegetarian": "2 eggs + 2 whole-wheat bread slices"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "High protein yogurt 200g + fruit",
+        "non_vegetarian": "High protein yogurt 200g + fruit"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Soya chunks 50g dry + rice 150g + vegetables 150g",
+        "non_vegetarian": "Chicken breast 150g + rice 150g + vegetables 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Banana 100g + dates 20g",
+        "non_vegetarian": "Banana 100g + dates 20g"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Whey protein 30g + banana 100g",
+        "non_vegetarian": "Whey protein 30g + banana 100g"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Low fat paneer 150g + 2 chapatis + vegetables 150g",
+        "non_vegetarian": "Chicken curry 150g + 2 chapatis + vegetables 150g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm milk + 5 crushed almonds",
+        "non_vegetarian": "150ml warm milk"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 4,
+    "title": "OATS, SPROUTS & CLEAN PROTEIN",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Warm water",
+        "non_vegetarian": "Warm water"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Oats dry 50g + toned milk 250ml",
+        "non_vegetarian": "Oats dry 50g + toned milk 250ml"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Papaya + buttermilk/ Orange +curd / Tender coconut water 200ml + roasted chana 25g",
+        "non_vegetarian": "Papaya + buttermilk/ Orange +curd / Tender coconut water 200ml + roasted chana 25g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Rajma 200g + rice 150g + salad 100g + curd 100g",
+        "non_vegetarian": "Fish curry 159g fish + rice 150g + vegetables 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Boiled sweet potato 150g",
+        "non_vegetarian": "Boiled sweet potato 150g"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "High protein yogurt 250g + banana 100g",
+        "non_vegetarian": "High protein yogurt 250g + banana 100g"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "2 chapatis + dal 180g + vegetables 150g + curd 100g",
+        "non_vegetarian": "Egg curry 3 eggs + 2 chapatis + salad 150g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "200ml warm low-fat milk",
+        "non_vegetarian": "200ml warm low-fat milk"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 5,
+    "title": "METABOLIC BOOST & HIGH VOLUME",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Cinnamon water",
+        "non_vegetarian": "Cinnamon water"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Vegetable poha 180g + curd 100g",
+        "non_vegetarian": "Egg burji 2 eggs + 2 whole wheat bread slices"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Sprouts 100g + lemon/ Apple + curd 100g/ Buttermilk 200ml + roasted chana 25g",
+        "non_vegetarian": "Sprouts 100g + lemon/ Apple + curd 100g/ Buttermilk 200ml + roasted chana 25g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "2 chapatis + dal 180g + any vegetable curry 150g + curd 100g",
+        "non_vegetarian": "Fish curry 150g fish + rice 150g + any vegetable curry 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Whole-wheat toast 2 slices + jam 15g",
+        "non_vegetarian": "Whole-wheat toast 2 slices + jam 15g"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Low-fat paneer 120g + any fruit",
+        "non_vegetarian": "2 boiled eggs + milk 200ml"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Vegetable kichidi 250g + low fat paneer 100g + salad 100g",
+        "non_vegetarian": "Grilled fish 150g + 2 chapatis + any vegetable curry 150g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm turmeric milk",
+        "non_vegetarian": "250ml warm turmeric milk"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 6,
+    "title": "WEEKEND STRENGTH & RECOVERY",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "1 glass warm water",
+        "non_vegetarian": "1 glass warm water"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "2 pesarattu 70g dry moong + Curd 100g",
+        "non_vegetarian": "2 egg dosas + sambar 150ml"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Guava + buttermilk/ Papaya + pumpkin seeds 10g / apple + roasted chana 20g",
+        "non_vegetarian": "Guava + buttermilk/ Papaya + pumpkin seeds 10g / apple + roasted chana 20g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Chole 200g + 2 chapatis + salad 100g",
+        "non_vegetarian": "Chicken curry 150g + 2 chapatis + vegetable curry 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "Light vegetable poha 120g",
+        "non_vegetarian": "Light vegetable poha 120g"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "Milk 250ml + roasted chana 30g",
+        "non_vegetarian": "Whey protein 30g + banana 100g"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Soya chunks 50g dry + rice 150g + any vegetable curry 150g",
+        "non_vegetarian": "Grilled fish + 2 chapatis + any vegetable curry 150g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "250ml warm milk",
+        "non_vegetarian": "250ml warm milk"
+      }
+    ]
+  },
+  {
+    "goal": "weight_management",
+    "weekday": 7,
+    "title": "DIGESTIVE RESET & CLEAN REFEED",
+    "meals": [
+      {
+        "slot": "early_morning",
+        "time_label": "Early Morning(6:30 AM)",
+        "vegetarian": "Jeera-ajwain water",
+        "non_vegetarian": "Jeera-ajwain water"
+      },
+      {
+        "slot": "breakfast",
+        "time_label": "Breakfast(8:30 AM)",
+        "vegetarian": "Vegetable upma 200g + curd 100g",
+        "non_vegetarian": "Egg burji 2 eggs + 2 whole wheat bread slices"
+      },
+      {
+        "slot": "mid_morning",
+        "time_label": "Mid-Morning(11:30 AM)",
+        "vegetarian": "Greek yogurt + apple / Sprouts 100g + buttermilk 200ml / roasted chana 25g + orange 150g",
+        "non_vegetarian": "Greek yogurt + apple / Sprouts 100g + buttermilk 200ml / roasted chana 25g + orange 150g"
+      },
+      {
+        "slot": "lunch",
+        "time_label": "Lunch(2:00 PM)",
+        "vegetarian": "Rajma 200g + rice 150g + salad 100g + curd 100g",
+        "non_vegetarian": "Egg curry 3 eggs + 2 chapatis + salad 150g"
+      },
+      {
+        "slot": "pre_workout",
+        "time_label": "Pre-Workout(5:00 PM)",
+        "vegetarian": "1 banana + green tea/coffee",
+        "non_vegetarian": "1 banana + green tea/coffee"
+      },
+      {
+        "slot": "post_workout",
+        "time_label": "Post-Workout(7:30 PM)",
+        "vegetarian": "High protein yogurt 250g + banana 100g",
+        "non_vegetarian": "2 boiled eggs + milk 200ml"
+      },
+      {
+        "slot": "dinner",
+        "time_label": "Dinner(9:00 PM)",
+        "vegetarian": "Soya chunks 50g dry + rice 150g + any vegetable curry 150g",
+        "non_vegetarian": "Chicken curry 150g chicken + 2 chapatis + vegetables 150g"
+      },
+      {
+        "slot": "bedtime",
+        "time_label": "Bedtime(10:30 PM)",
+        "vegetarian": "150ml warm milk + pinch of turmeric",
+        "non_vegetarian": "150ml warm milk + pinch of turmeric"
+      }
+    ]
+  }
+]

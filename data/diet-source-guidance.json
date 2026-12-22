@@ -1,0 +1,202 @@
+[
+  {
+    "goal": "muscle_gain",
+    "source_file": "Muscle_Gain_Indian_Diet_Plan.docx",
+    "bmi_matrix": [
+      [
+        "BMI & Weight Tier",
+        "BMI Range (kg/m²)",
+        "Typical Body Weight",
+        "Calorie Surplus Strategy",
+        "Dietitian Portion Adjustment"
+      ],
+      [
+        "Category A: Underweight / Hardgainer",
+        "< 18.5 kg/m²",
+        "45 – 58 kg",
+        "+450 to +550 kcal above maintenance",
+        "Add +1 Roti, +1 Banana, +1 tbsp Peanut Butter & full-fat milk daily"
+      ],
+      [
+        "Category B: Normal / Lean Frame",
+        "18.5 – 22.9 kg/m²",
+        "59 – 74 kg",
+        "+300 to +400 kcal clean surplus",
+        "Follow Base Meal Plan (2,400 – 2,650 kcal) as written below"
+      ],
+      [
+        "Category C: Overweight / Skinny-Fat",
+        "23.0 – 24.9 kg/m²",
+        "75 – 85 kg",
+        "Body Recomp (Maintenance / +150 kcal)",
+        "Keep protein high; reduce rice/roti by 25% & skip extra ghee/sugar"
+      ],
+      [
+        "Category D: Heavy / High Body Fat",
+        "≥ 25.0 kg/m²",
+        "86 kg & above",
+        "Lean Cut (-300 kcal) + High Protein",
+        "Cut carbs by 35% (2 rotis max/meal), use skimmed milk & egg whites"
+      ]
+    ],
+    "training_tiers": [
+      [
+        "Training Experience",
+        "Workout Style & Volume",
+        "Daily Calorie Target",
+        "Protein Requirement",
+        "How to Modify the 8 Plans Below"
+      ],
+      [
+        "1. BEGINNER(0 – 6 Months)",
+        "3–4 days/week; learning form, moderate weights, lower energy burn",
+        "Lower Calories:1,900 – 2,150 kcal",
+        "1.4 – 1.6 g / kg(Approx. 95–115g/day)",
+        "Consume smaller portions: 2 rotis instead of 3, 1 bowl rice instead of 1.5, & 1 scoop whey/day max."
+      ],
+      [
+        "2. INTERMEDIATE(6 Months – 2 Yrs)",
+        "4–5 days/week; progressive overload, compound + isolation lifts",
+        "Moderate Surplus:2,400 – 2,650 kcal",
+        "1.7 – 1.9 g / kg(Approx. 135–155g/day)",
+        "Follow the EXACT Base Plans (1 to 8) listed below without reduction."
+      ],
+      [
+        "3. ADVANCED / HEAVY LIFTER (2+ Yrs)",
+        "5–6 days/week; heavy squats, deadlifts, bench press, high CNS fatigue",
+        "High Surplus:2,800 – 3,100+ kcal",
+        "2.0 – 2.2 g / kg(Approx. 165–190g/day)",
+        "High Protein & Recovery Boost: Add +50g chicken/paneer per meal, +2 egg whites, +1 bowl rice & 5g Creatine."
+      ]
+    ],
+    "review_note": "Source categories and portion ranges are reference material. Dietician approval is required before treating calorie targets as individualized advice."
+  },
+  {
+    "goal": "fat_loss",
+    "source_file": "weight loss.docx",
+    "bmi_matrix": [
+      [
+        "BMI & Weight Tier",
+        "BMI Range (kg/m²)",
+        "Typical Body Weight",
+        "Calorie management Strategy",
+        "Dietitian Portion Adjustment"
+      ],
+      [
+        "Category A: Underweight / Hardgainer",
+        "< 18.5 kg/m²",
+        "Below 47.4kg",
+        "No calorie deficit; focus on healthy weight gain",
+        "Increase energy-dense food portions"
+      ],
+      [
+        "Category B: Normal / Lean Frame",
+        "18.5 – 22.9 kg/m²",
+        "47.4 – 63.7 kg",
+        "0 kcal or surplus",
+        "Maintain balance portions of carbohydrates, protein and fats"
+      ],
+      [
+        "Category C: Overweight / Skinny-Fat",
+        "23.0 – 24.9 kg/m²",
+        "64 – 76.5 kg",
+        "100-200 kcal deficit",
+        "Slightly reduce calorie-dense portions if indicated"
+      ],
+      [
+        "Category D: Heavy / High Body Fat",
+        "≥ 25.0 kg/m²",
+        "76.8kg & above",
+        "300 – 400 kcal deficit",
+        "Moderate portion adjustment"
+      ]
+    ],
+    "training_tiers": [
+      [
+        "Training Experience",
+        "Daily Calorie Target",
+        "Protein Requirement"
+      ],
+      [
+        "1. BEGINNER(0 – 6 Months)",
+        "Lower Calories:1,500 – 1,900 kcal",
+        "1.4 – 1.8 g / kg"
+      ],
+      [
+        "2. INTERMEDIATE(6 Months – 2 Yrs)",
+        "Moderate Surplus:1,700 – 2,200 kcal",
+        "1.6 – 2.0 g / kg"
+      ],
+      [
+        "3. ADVANCED / HEAVY LIFTER (2+ Yrs)",
+        "High Surplus:1,900 – 2,500 kcal",
+        "1.8 – 2.2 g / kg"
+      ]
+    ],
+    "review_note": "Source categories and portion ranges are reference material. Dietician approval is required before treating calorie targets as individualized advice."
+  },
+  {
+    "goal": "weight_management",
+    "source_file": "weight management.docx",
+    "bmi_matrix": [
+      [
+        "BMI & Weight Tier",
+        "BMI Range (kg/m²)",
+        "Typical Body Weight",
+        "Calorie management Strategy",
+        "Dietitian Portion Adjustment"
+      ],
+      [
+        "Category A: Underweight / Hardgainer",
+        "< 18.5 kg/m²",
+        "45 – 58 Kg",
+        "Maintenance or gradual weight gain",
+        "Include adequate calories, protein, healthy fats and balanced carbohydrates."
+      ],
+      [
+        "Category B: Normal / Lean Frame",
+        "18.5 – 22.9 kg/m²",
+        "59 – 74 Kg",
+        "Maintenance calories",
+        "Follow balanced meal plan, maintain appropriate portions of protein, carbs and fats."
+      ],
+      [
+        "Category C: Overweight / Skinny-Fat",
+        "23.0 – 24.9 kg/m²",
+        "75 - 85 Kg",
+        "Maintenance or -200 to -300 kcal deficit",
+        "Control excess fats and refined sugars; maintain protein and fiber intake."
+      ],
+      [
+        "Category D: Heavy / High Body Fat",
+        "≥ 25.0 kg/m²",
+        "86 kg & above",
+        "-300 to -500 kcal deficit, if appropriate",
+        "Moderate carbohydrate portions, prioritize protein, vegetables and high-fiber foods."
+      ]
+    ],
+    "training_tiers": [
+      [
+        "Training Experience",
+        "Daily Calorie Target",
+        "Protein Requirement"
+      ],
+      [
+        "1. BEGINNER(0 – 6 Months)",
+        "Lower Calories:1,750 – 2,100 kcal",
+        "1.2 – 1.6 g / kg"
+      ],
+      [
+        "2. INTERMEDIATE(6 Months – 2 Yrs)",
+        "Moderate Surplus:1,960 – 2,300 kcal",
+        "1.6 – 1.8 g / kg"
+      ],
+      [
+        "3. ADVANCED / HEAVY LIFTER (2+ Yrs)",
+        "High Surplus:2,100 – 2,450 kcal",
+        "1.8 – 2.2 g / kg"
+      ]
+    ],
+    "review_note": "Source categories and portion ranges are reference material. Dietician approval is required before treating calorie targets as individualized advice."
+  }
+]

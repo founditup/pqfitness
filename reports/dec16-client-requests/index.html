@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>PQ FIT · Client request verification · 16 December 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to evidence</a>
+  <div class="masthead">
+    <div class="brand"><span class="brandmark">PQ<span>FIT</span></span><span class="brandline">RELEASE EVIDENCE / 16 DECEMBER 2026</span></div>
+    <a class="app-link" href="https://www.pqfit.club/" target="_blank" rel="noopener">Open PQ FIT <span aria-hidden="true">↗</span></a>
+  </div>
+  <header class="hero">
+    <p class="eyebrow">CLIENT REQUEST → IMPLEMENTATION → VERIFICATION</p>
+    <h1>Three connected changes.<br><em>One working experience.</em></h1>
+    <p class="lead">This report maps the 15 December client notes to the running PQ FIT interface, application code, and Supabase checks performed on 16 December 2026. Screenshots are captured from the application; each is marked as demo or signed-in.</p>
+    <div class="hero-stats" aria-label="Release summary">
+      <div><strong>03</strong><span>client requests</span></div>
+      <div><strong>03</strong><span>app workflows</span></div>
+      <div><strong>01</strong><span>connected Supabase project</span></div>
+    </div>
+  </header>
+  <nav class="section-nav" aria-label="Report sections"><a href="#steps">01 Steps</a><a href="#community">02 Community</a><a href="#trainer">03 Trainer</a><a href="#checks">Verification</a><a href="#remaining">Device checks</a></nav>
+  <main id="main">
+    <section class="intro"><p class="eyebrow">SCOPE</p><p>The client requested automatic step tracking, a community visible to every signed-in gym user, and trainer availability during onboarding. The three flows are implemented in the Expo application and backed by scoped Supabase tables or functions. Native sensor and media checks are identified separately below.</p></section>
+
+    <section id="steps" class="case">
+      <div class="case-heading"><span class="index">01 / 03</span><div><p class="eyebrow">MEMBER / TODAY</p><h2>Steps come from the phone</h2></div><span class="state implemented">Implemented</span></div>
+      <p class="request"><b>Client request</b> “The steps count should be tracked automatically by the application instead of members entering manually.”</p>
+      <div class="case-grid">
+        <figure class="capture"><button class="image-button" type="button" data-zoom="screenshots/member-steps.jpg" aria-label="Enlarge member dashboard screenshot"><img src="screenshots/member-steps.jpg" alt="Actual signed-in PQ FIT member dashboard showing zero steps, automatic sync copy, and no manual input" loading="lazy"><span class="zoom-icon" aria-hidden="true">↗</span></button><figcaption><b>RUNNING APP / SIGNED-IN QA MEMBER ON WEB</b> The Today card shows 0 steps and a mobile-app availability message. The former manual input and Save action are absent.</figcaption></figure>
+        <div class="evidence">
+          <div class="callout"><span>01</span><p>Today displays an 8,000-step meter and a sync state. A permission action appears on a device when access is needed.</p></div>
+          <div class="callout"><span>02</span><p>iOS reads Core Motion; Android reads Health Connect. The native hook syncs on app open, resume, and while active.</p></div>
+          <div class="callout"><span>03</span><p>The <code>record_device_steps</code> function accepts only an authenticated member at their active gym and current gym date. Direct member writes are revoked; repeated syncs keep the largest count.</p></div>
+          <p class="source">Evidence: <a href="../../src/useAutomaticSteps.native.ts">native step hook</a> · <a href="../../src/screens/LiveWorkspaceScreen.tsx">Today UI</a> · <a href="../../supabase/migrations/20261216_automatic_device_steps.sql">database migration</a></p>
+        </div>
+      </div>
+      <p class="limit"><b>Device boundary.</b> The screenshot is from a signed-in web session, where native steps are unavailable. A real count requires a phone and motion permission. Android Health Connect needs a rebuilt installed app; the fresh APK could not be built because this workspace lacks EAS project access.</p>
+    </section>
+
+    <section id="community" class="case">
+      <div class="case-heading"><span class="index">02 / 03</span><div><p class="eyebrow">MEMBER · TRAINER · OWNER</p><h2>One community across gyms</h2></div><span class="state implemented">Implemented</span></div>
+      <p class="request"><b>Client request</b> “Every user of the application should be able to see other users’ posts and should react, comment and see other members’ profiles.”</p>
+      <div class="case-grid">
+        <div class="capture-gallery"><figure class="capture"><button class="image-button" type="button" data-zoom="screenshots/community-feed.jpg" aria-label="Enlarge community feed screenshot"><img src="screenshots/community-feed.jpg" alt="Actual signed-in PQ FIT shared community feed showing a cross-gym post" loading="lazy"><span class="zoom-icon" aria-hidden="true">↗</span></button><figcaption><b>01 / SHARED FEED</b> Signed-in member sees posts from across PQ FIT.</figcaption></figure><div class="subcaptures"><figure class="capture"><button class="image-button" type="button" data-zoom="screenshots/community-comments.jpg" aria-label="Enlarge community reactions and comments screenshot"><img src="screenshots/community-comments.jpg" alt="Actual PQ FIT community post with reaction controls and comment field" loading="lazy"><span class="zoom-icon" aria-hidden="true">↗</span></button><figcaption><b>02 / ENGAGE</b> React and comment controls.</figcaption></figure><figure class="capture"><button class="image-button" type="button" data-zoom="screenshots/community-profile.jpg" aria-label="Enlarge community member profile screenshot"><img src="screenshots/community-profile.jpg" alt="Actual PQ FIT community member profile showing public name and recent posts" loading="lazy"><span class="zoom-icon" aria-hidden="true">↗</span></button><figcaption><b>03 / PROFILE</b> Public identity and posts.</figcaption></figure></div></div>
+        <div class="evidence">
+          <div class="callout"><span>01</span><p>Active members, trainers, and owners read the shared feed across gyms. Publishing remains tied to the author’s own active gym membership.</p></div>
+          <div class="callout"><span>02</span><p>Users can react, comment, open an author’s public card, and view a profile’s posts. Community cards contain only display name and avatar.</p></div>
+          <div class="callout"><span>03</span><p>Live QA: a member from gym A read two posts from gym B. A reaction and comment were created inside a rolled-back test transaction. An account with no membership read zero posts, profiles, reactions, and comments.</p></div>
+          <p class="source">Evidence: <a href="../../src/screens/CommunityScreen.tsx">community UI</a> · <a href="../../supabase/migrations/20261216_community_network.sql">engagement policies</a> · <a href="../../supabase/migrations/20261216_community_identity_cards.sql">public identity cards</a></p>
+        </div>
+      </div>
+      <p class="limit"><b>Device boundary.</b> The signed-in feed and database permissions were checked. Photo and video capture/upload and playback still need an authenticated physical-device check.</p>
+    </section>
+
+    <section id="trainer" class="case">
+      <div class="case-heading"><span class="index">03 / 03</span><div><p class="eyebrow">TRAINER / FIRST SIGN-IN & SLOTS</p><h2>Availability before coaching</h2></div><span class="state implemented">Implemented</span></div>
+      <p class="request"><b>Client request</b> Ask trainers for available day and week slots, whether they are active today, and how many members they can handle per session.</p>
+      <div class="case-grid">
+        <figure class="capture"><button class="image-button" type="button" data-zoom="screenshots/trainer-setup.jpg" aria-label="Enlarge trainer onboarding screenshot"><img src="screenshots/trainer-setup.jpg" alt="Actual PQ FIT trainer onboarding form for weekly sessions, capacity and active today" loading="lazy"><span class="zoom-icon" aria-hidden="true">↗</span></button><figcaption><b>RUNNING APP / SIGNED-IN QA TRAINER</b> The first-sign-in form exposes weekly sessions, per-session capacity, and today’s availability. No QA schedule was saved for this screenshot.</figcaption></figure>
+        <div class="evidence">
+          <div class="callout"><span>01</span><p>First sign-in asks the trainer to add one or more weekly sessions. Each has a start time, end time, and 1–25 member capacity.</p></div>
+          <div class="callout"><span>02</span><p>“Active today” can be changed from the trainer Slots page. A day off removes new booking availability without erasing the weekly schedule.</p></div>
+          <div class="callout"><span>03</span><p>Live QA, rolled back afterward: setting the trainer inactive made slot availability zero and rejected a new booking. The test left no QA schedule data behind.</p></div>
+          <p class="source">Evidence: <a href="../../src/screens/TrainerAvailabilitySetup.tsx">setup and day control</a> · <a href="../../src/screens/MemberEntryGate.tsx">first-sign-in gate</a> · <a href="../../supabase/migrations/20261216194500_trainer_availability_onboarding.sql">booking rules</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="checks" class="checks"><p class="eyebrow">VERIFICATION LOG / 16 DECEMBER 2026</p><h2>What was checked</h2><div class="checks-grid">
+      <div><span class="check">PASS</span><strong>TypeScript</strong><p><code>npx tsc --noEmit</code></p></div>
+      <div><span class="check">PASS</span><strong>Demo workflow</strong><p><code>npm run test:demo</code></p></div>
+      <div><span class="check">PASS</span><strong>Android JS bundle</strong><p><code>npx expo export --platform android</code></p></div>
+      <div><span class="check">PASS</span><strong>Supabase policies</strong><p>Authenticated scope and no-membership denial checked with isolated QA identities.</p></div>
+      <div><span class="check">PASS</span><strong>Trainer booking rule</strong><p>Inactive day blocked a new booking in a rolled-back live transaction.</p></div>
+      <div><span class="check">PASS</span><strong>Community interaction</strong><p>Cross-gym read, reaction, comment and public author card checked in rolled-back live tests.</p></div>
+    </div></section>
+
+    <section id="remaining" class="remaining"><p class="eyebrow">RELEASE NOTES</p><h2>Checks that require a phone</h2><ul><li>Allow iOS Motion &amp; Fitness and verify a real daily Core Motion count syncs to Supabase.</li><li>Obtain EAS project build access, build a fresh Android APK, grant Health Connect Steps access, and verify a real daily count and PQ score refresh. Expo Go cannot exercise this integration.</li><li>Capture and upload a community photo/video on an authenticated device, then verify another account can open it.</li><li>Sensor totals are reported by the client; the server validates membership, date, source and range but cannot cryptographically attest a phone reading.</li></ul></section>
+  </main>
+  <footer><span>PQ FIT · Client request verification · 16 December 2026</span><a href="https://www.pqfit.club/" target="_blank" rel="noopener">Open application ↗</a></footer>
+  <dialog id="viewer" aria-label="Screenshot viewer"><form method="dialog"><button class="close" aria-label="Close screenshot">×</button></form><img alt="Expanded application screenshot"></dialog>
+  <script src="report.js"></script>
+</body>
+</html>
